@@ -1,0 +1,6 @@
+{
+  "name": "Lighthouse Station Nine — 404",
+  "description": "Custom 404 error page and harbour radio landing page for The Last Transmission.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

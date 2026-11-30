@@ -1,0 +1,84 @@
+/* ==========================================================================
+   Mochi Post — Design System Tokens
+   One unified token sheet for Daytime Village (/) & Dusk Village (/404)
+   ========================================================================== */
+
+:root {
+  /* Typography — Friendly rounded stack with zero external dependencies */
+  --font-rounded: 'Nunito', 'Quicksand', 'Hiragino Maru Gothic ProN', 'Yu Gothic UI',
+    'Segoe UI Rounded', 'SF Pro Rounded', ui-rounded, system-ui, -apple-system, sans-serif;
+  --font-hand: 'Bradley Hand', 'Segoe Print', 'Chalkboard SE', 'Comic Neue', cursive, sans-serif;
+  --font-mono: 'SF Mono', 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  /* Radii & Motion */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Daytime Village Palette (Warm Cream & Peach — 200 OK) */
+  --bg-page: #fff8f0;
+  --bg-gradient-top: #ffedd8;
+  --bg-gradient-bottom: #fff8f0;
+  --surface-card: #fffdf9;
+  --surface-soft: #ffeedc;
+  --ink-primary: #3b2420;
+  --ink-muted: #6c4842;
+  --border-soft: rgba(59, 36, 32, 0.14);
+  --border-strong: rgba(59, 36, 32, 0.28);
+
+  --accent-primary: #b8324f;
+  --accent-primary-hover: #9f2640;
+  --accent-primary-ink: #ffffff;
+  --accent-secondary: #fff3e6;
+
+  --stamp-ok-bg: #dcfce7;
+  --stamp-ok-border: #15803d;
+  --stamp-ok-ink: #14532d;
+
+  --shadow-card: 0 12px 28px rgba(108, 72, 66, 0.1);
+  --shadow-lift: 0 16px 34px rgba(108, 72, 66, 0.14);
+  --focus-ring: #b8324f;
+
+  /* Dusk Village Palette Tokens (Shared for 404 override) */
+  --dusk-sky-top: #211834;
+  --dusk-sky-mid: #3c234a;
+  --dusk-sky-bottom: #733658;
+  --dusk-surface: #2d1f42;
+  --dusk-surface-soft: #3a2954;
+  --dusk-ink: #fff6ee;
+  --dusk-ink-muted: #e5d8f2;
+  --dusk-border: rgba(255, 246, 238, 0.18);
+  --dusk-border-strong: rgba(255, 246, 238, 0.34);
+
+  --lantern-gold: #ffd166;
+  --lantern-gold-hover: #ffe08a;
+  --lantern-ink: #211834;
+
+  --stamp-lost-bg: #ffe4eb;
+  --stamp-lost-border: #e11d48;
+  --stamp-lost-ink: #9f1239;
+}
+
+/* Dusk Village Theme Override for 404 Page */
+body.theme-dusk {
+  --bg-page: var(--dusk-sky-top);
+  --bg-gradient-top: var(--dusk-sky-top);
+  --bg-gradient-bottom: var(--dusk-sky-bottom);
+  --surface-card: var(--dusk-surface);
+  --surface-soft: var(--dusk-surface-soft);
+  --ink-primary: var(--dusk-ink);
+  --ink-muted: var(--dusk-ink-muted);
+  --border-soft: var(--dusk-border);
+  --border-strong: var(--dusk-border-strong);
+
+  --accent-primary: var(--lantern-gold);
+  --accent-primary-hover: var(--lantern-gold-hover);
+  --accent-primary-ink: var(--lantern-ink);
+  --accent-secondary: #3a2954;
+
+  --shadow-card: 0 18px 40px rgba(14, 8, 24, 0.45);
+  --shadow-lift: 0 22px 48px rgba(14, 8, 24, 0.55);
+  --focus-ring: #ffd166;
+}

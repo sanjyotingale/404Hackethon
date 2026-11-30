@@ -1,0 +1,17 @@
+{
+  "name": "mochi-post-404",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Mochi Post — Custom 404 Hackathon entry (haX.baby) in Node.js + Express",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node --check server.js && node --check public/js/shared.js && node --check public/js/404.js",
+    "lint": "node --check server.js && node --check public/js/shared.js && node --check public/js/404.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>404 · Parcel Lost — Mochi Post</title>
+    <meta
+      name="description"
+      content="Oh no! Mochi Post couldn't find a parcel for this address. Pull the ribbon on the lost parcel or head safely back home."
+    />
+    <meta name="theme-color" content="#211834" />
+    <meta property="og:title" content="404 · Parcel Lost — Mochi Post" />
+    <meta
+      property="og:description"
+      content="A lost parcel at dusk in Mochi Post village. Find your way back or unwrap the mystery parcel."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/css/tokens.css" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body class="theme-dusk">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Dusk Village Sky: Lavender-to-Pink & Twinkling Stars -->
+    <div class="sky-decor" aria-hidden="true">
+      <div class="dusk-moon-glow"></div>
+      <span class="dusk-star dusk-star--1"></span>
+      <span class="dusk-star dusk-star--2"></span>
+      <span class="dusk-star dusk-star--3"></span>
+      <span class="dusk-star dusk-star--4"></span>
+      <span class="dusk-star dusk-star--5"></span>
+      <span class="dusk-star dusk-star--6"></span>
+      <span class="dusk-star dusk-star--7"></span>
+    </div>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand-wrap" href="/">
+          <img class="brand-icon" src="/favicon.svg" alt="" width="32" height="32" />
+          <span>Mochi Post</span>
+        </a>
+
+        <div class="header-controls">
+          <div class="lang-group" role="group" aria-label="Language switcher">
+            <button class="lang-btn" type="button" data-lang="en" aria-pressed="true">English</button>
+            <button class="lang-btn" type="button" data-lang="hi" aria-pressed="false">हिन्दी</button>
+            <button class="lang-btn" type="button" data-lang="mr" aria-pressed="false">मराठी</button>
+          </div>
+
+          <button
+            id="sound-toggle"
+            class="btn-sound"
+            type="button"
+            aria-pressed="false"
+            aria-label="Toggle gentle chime sound"
+          >
+            Sound: Muted
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <div class="shell dusk-grid">
+        <!-- Left Column: Immediate Plain-Language 404 Explanation & Safe Escape -->
+        <section class="dusk-copy-col" aria-labelledby="dusk-heading">
+          <div id="stamp-lost" class="stamp-lost" role="status">
+            404 · Parcel Lost
+          </div>
+
+          <h1 id="dusk-heading" class="dusk-heading">
+            <span id="headline-prefix">Oh no! We couldn't find a parcel for </span><code id="broken-path" class="broken-path-pill">/unknown-path</code><span id="headline-suffix">.</span>
+          </h1>
+
+          <p id="dusk-subcopy" class="dusk-subcopy">
+            Our cloud-bunny postmaster checked every twilight shelf, but this address never arrived
+            at Mochi Post.
+          </p>
+
+          <!-- Fuzzy-Matched "Did You Mean" Suggestion -->
+          <div class="did-you-mean-card" aria-label="Suggested destination">
+            <span id="dym-label" class="dym-label">Did you mean</span>
+            <p id="dym-message" class="dym-message">Closest village counter:</p>
+            <a id="dym-link" class="dym-link" href="/">Home — Main Post Office</a>
+          </div>
+
+          <!-- Always-Visible Escape Hatch (Works in Fresh Tab with Zero History) -->
+          <div class="escape-actions">
+            <a id="take-home-btn" class="btn btn-primary" href="/">Take me home</a>
+            <button id="back-btn" class="btn btn-secondary" type="button">Go back</button>
+          </div>
+        </section>
+
+        <!-- Right Column: Interactive Dusk Counter, Pull-Ribbon Parcel & Secret Ear Tap -->
+        <section id="dusk-stage" class="dusk-stage" aria-labelledby="stage-title">
+          <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+
+          <div class="stage-header">
+            <h2 id="stage-title" class="stage-title">Dusk Counter · Lost &amp; Found Parcel</h2>
+            <span id="lantern-status" class="lantern-status">Lantern Lit · Counter Closed</span>
+          </div>
+
+          <div class="parcel-scene-wrap">
+            <div style="position: relative; width: 100%; max-width: 380px;">
+              <!-- Accessible hidden-secret button layered over Mochi's left ear -->
+              <button
+                id="bunny-ear-btn"
+                class="ear-tap-btn"
+                type="button"
+                aria-label="Tap Mochi the bunny’s ear"
+              ></button>
+
+              <!-- Inline SVG: Dusk Village Closed Counter, Hanging Lantern, Sleepy Bunny & Wrapped Parcel -->
+              <svg
+                class="dusk-svg"
+                viewBox="0 0 380 260"
+                role="img"
+                aria-label="Mochi the sleepy cloud-bunny peeking behind a ribbon-wrapped lost parcel at the closed lantern-lit dusk post counter"
+              >
+                <defs>
+                  <radialGradient id="lantern-glow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#FFD166" stop-opacity="0.7" />
+                    <stop offset="100%" stop-color="#FFD166" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+
+                <!-- Closed dusk counter shutters in background -->
+                <rect x="34" y="42" width="236" height="148" rx="16" fill="#231738" stroke="#6E528C" stroke-width="2.5" />
+                <line x1="34" y1="74" x2="270" y2="74" stroke="#6E528C" stroke-width="2" />
+                <line x1="34" y1="104" x2="270" y2="104" stroke="#6E528C" stroke-width="2" />
+                <rect x="116" y="48" width="72" height="20" rx="10" fill="#3A2954" stroke="#FFD166" stroke-width="1.5" />
+                <text x="152" y="62" text-anchor="middle" fill="#FFD166" font-size="10" font-weight="700" font-family="sans-serif">CLOSED</text>
+
+                <!-- Hanging warm dusk lantern -->
+                <circle cx="322" cy="94" r="52" fill="url(#lantern-glow)" />
+                <line x1="322" y1="18" x2="322" y2="62" stroke="#E5D8F2" stroke-width="2.5" />
+                <rect x="307" y="62" width="30" height="40" rx="10" fill="#FFD166" stroke="#3B2420" stroke-width="2.5" />
+                <rect x="303" y="58" width="38" height="8" rx="4" fill="#4A3268" stroke="#E5D8F2" stroke-width="1.5" />
+                <rect x="303" y="100" width="38" height="8" rx="4" fill="#4A3268" stroke="#E5D8F2" stroke-width="1.5" />
+
+                <!-- Pop-out Bunny (rises when parcel opens) -->
+                <g class="bunny-pop">
+                  <!-- Left ear (interactive secret target) -->
+                  <g id="bunny-left-ear">
+                    <ellipse cx="169" cy="80" rx="11" ry="25" transform="rotate(-12 169 80)" fill="#FFF8F0" stroke="#3B2420" stroke-width="2.8" />
+                    <ellipse cx="169" cy="82" rx="5.5" ry="14" transform="rotate(-12 169 82)" fill="#FFB3C6" />
+                  </g>
+                  <!-- Right ear -->
+                  <ellipse cx="211" cy="82" rx="11" ry="24" transform="rotate(14 211 82)" fill="#FFF8F0" stroke="#3B2420" stroke-width="2.8" />
+                  <ellipse cx="211" cy="84" rx="5.5" ry="13" transform="rotate(14 211 84)" fill="#FFB3C6" />
+
+                  <!-- Head -->
+                  <ellipse cx="190" cy="118" rx="36" ry="28" fill="#FFF8F0" stroke="#3B2420" stroke-width="2.8" />
+                  <!-- Sleepy crescent eyes -->
+                  <path d="M172 116 Q177 112 182 116" fill="none" stroke="#3B2420" stroke-width="2.5" stroke-linecap="round" />
+                  <path d="M198 116 Q203 112 208 116" fill="none" stroke="#3B2420" stroke-width="2.5" stroke-linecap="round" />
+                  <!-- Rosy cheeks & gentle smile -->
+                  <circle cx="167" cy="124" r="5" fill="#FF9EBB" />
+                  <circle cx="213" cy="124" r="5" fill="#FF9EBB" />
+                  <path d="M185 125 Q190 130 195 125" fill="none" stroke="#3B2420" stroke-width="2.4" stroke-linecap="round" />
+                </g>
+
+                <!-- Dusk Wooden Countertop -->
+                <rect x="26" y="212" width="328" height="28" rx="12" fill="#4D356B" stroke="#8C6EB0" stroke-width="2.5" />
+
+                <!-- Wrapped Lost Parcel -->
+                <rect x="122" y="142" width="136" height="74" rx="14" fill="#FFD6A5" stroke="#3B2420" stroke-width="3" />
+                <rect x="180" y="142" width="20" height="74" fill="#E11D48" />
+                <rect x="122" y="172" width="136" height="16" fill="#E11D48" />
+
+                <!-- Parcel Lid & Ribbon Bow (lifts away when opened) -->
+                <g class="parcel-lid">
+                  <rect x="116" y="132" width="148" height="22" rx="10" fill="#FFE8CC" stroke="#3B2420" stroke-width="3" />
+                  <rect x="180" y="132" width="20" height="22" fill="#E11D48" />
+                  <!-- Ribbon bow -->
+                  <ellipse cx="176" cy="126" rx="13" ry="8" transform="rotate(-20 176 126)" fill="#FF6B8B" stroke="#3B2420" stroke-width="2.2" />
+                  <ellipse cx="204" cy="126" rx="13" ry="8" transform="rotate(20 204 126)" fill="#FF6B8B" stroke="#3B2420" stroke-width="2.2" />
+                  <circle cx="190" cy="129" r="6" fill="#E11D48" stroke="#3B2420" stroke-width="2.2" />
+                </g>
+              </svg>
+            </div>
+
+            <div class="ribbon-control-row">
+              <button
+                id="ribbon-control"
+                class="ribbon-pull-btn"
+                type="button"
+              >
+                Pull ribbon to open parcel
+              </button>
+              <p id="ribbon-hint" class="ribbon-hint">
+                Drag the ribbon downward, or click / press Enter or Space.
+              </p>
+            </div>
+          </div>
+
+          <!-- Live Screen-Reader Announcement -->
+          <div id="parcel-live" class="sr-only" aria-live="polite"></div>
+
+          <!-- Revealed Handwritten Note & Secret Collector Stamp -->
+          <div id="parcel-note" class="parcel-note" aria-live="polite" hidden>
+            <p id="note-handwriting" class="note-handwriting">
+              “Dear traveller, this little parcel drifted off into the dusk clouds—but I tucked a
+              fresh star-stamp inside to brighten your trip back to the village!” — Mochi
+            </p>
+            <div class="stamp-tray">
+              <span id="dusk-stamp-badge" class="collector-stamp collector-stamp--dusk">
+                Collector Stamp · Dusk Parcel
+              </span>
+            </div>
+          </div>
+
+          <!-- Hidden 5-Tap Bunny Ear Secret -->
+          <div id="golden-secret-box" class="golden-secret-box" aria-live="polite" hidden>
+            <p id="golden-title" class="golden-secret-title">Golden Starlight Stamp Unlocked!</p>
+            <p id="golden-msg" class="golden-secret-msg">
+              You gently tapped Mochi’s ear 5 times! May every lost path lead you somewhere warm and kind.
+            </p>
+            <div class="stamp-tray">
+              <span id="golden-stamp-badge" class="collector-stamp collector-stamp--golden">
+                Golden Stamp · Sleepy Ear
+              </span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <span>Mochi Post · Dusk Village 404</span>
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/shared.js" defer></script>
+    <script src="/js/404.js" defer></script>
+  </body>
+</html>
